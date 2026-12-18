@@ -114,7 +114,7 @@ Implemented image processing and machine learning models to estimate soil nutrie
 
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/ayushsin2004/ayushsin2004/output/github-contribution-grid-snake.svg" width="100%"/>
+<img src="https://raw.githubusercontent.com/ayushsin2004/ayushsin2004/output/github-contribution-grid-snake-dark.svg" width="100%" />
 
 </div>
 
