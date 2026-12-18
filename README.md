@@ -89,6 +89,7 @@ AI-based project using image processing and machine learning to estimate soil nu
 </div>
 
 ---
+<img src="https://raw.githubusercontent.com/ayushsin2004/ayushsin2004/output/github-contribution-grid-snake.svg" width="100%" />
 
 ## `Let's Connect`
 
