@@ -104,7 +104,7 @@ Implemented image processing and machine learning models to estimate soil nutrie
 
 <div align="center">
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=ayushsin2004&bg_color=050505&color=00FF99&line=00C8FF&point=FFFFFF&area=true&hide_border=true" width="100%"/>
+<img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=ayushsin2004&bg_color=050505&color=00FF99&line=00C8FF&point=FFFFFF&area=true&hide_border=true" width="100%"/>
 
 </div>
 
