@@ -124,16 +124,12 @@ Implemented image processing and machine learning models to estimate soil nutrie
 
 <div align="center">
 
-<a href="https://github.com/ayushsin2004">
-<img src="https://img.shields.io/badge/GITHUB-00FF99?style=for-the-badge&logo=github&logoColor=black"/>
-</a>
+[![GitHub](https://img.shields.io/badge/GitHub-AYUSHSIN2004-00FF99?style=for-the-badge&logo=github&logoColor=black)](https://github.com/ayushsin2004)
 
-<br/><br/>
+<br/>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00FF99,100:050505&height=100&section=footer"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00FF99,100:050505&height=100&section=footer" width="100%"/>
 
-### `ACCESS GRANTED`
-
-**Think Like An Attacker. Defend Like A Professional.**
+**THINK LIKE AN ATTACKER. DEFEND LIKE A PROFESSIONAL.**
 
 </div>
