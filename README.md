@@ -84,12 +84,13 @@ AI-based project using image processing and machine learning to estimate soil nu
 
 <div align="center">
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=ayushsin2004&theme=chartreuse-dark&hide_border=true" width="100%" />
+
+<img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=ayushsin2004&theme=github-dark&hide_border=true" width="100%" />
+
 
 </div>
 
 ---
-<img src="https://raw.githubusercontent.com/ayushsin2004/ayushsin2004/output/github-contribution-grid-snake.svg" width="100%" />
 
 ## `Let's Connect`
 
