@@ -120,16 +120,36 @@ Implemented image processing and machine learning models to estimate soil nutrie
 
 ---
 
-## `07 // CONNECT`
+
+## `07 // CONNECT WITH ME`
 
 <div align="center">
 
-[![GitHub](https://img.shields.io/badge/GitHub-AYUSHSIN2004-00FF99?style=for-the-badge&logo=github&logoColor=black)](https://github.com/ayushsin2004)
+<a href="https://www.linkedin.com/in/ayushsin2004/">
+<img src="https://img.shields.io/badge/LINKEDIN-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
+</a>
 
-<br/>
+<a href="https://github.com/ayushsin2004">
+<img src="https://img.shields.io/badge/GITHUB-181717?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00FF99,100:050505&height=100&section=footer" width="100%"/>
+<a href="https://profile.hackthebox.com/profile/019fa912-bc2a-71d2-b887-68e023cf53e8">
+<img src="https://img.shields.io/badge/HACK_THE_BOX-9FEF00?style=for-the-badge&logo=hackthebox&logoColor=black"/>
+</a>
 
-**THINK LIKE AN ATTACKER. DEFEND LIKE A PROFESSIONAL.**
+<a href="https://tryhackme.com/p/ajsingh242004">
+<img src="https://img.shields.io/badge/TRYHACKME-C11111?style=for-the-badge&logo=tryhackme&logoColor=white"/>
+</a>
+
+<a href="https://ayushsin2004.github.io/Portfolio/index.html#top">
+<img src="https://img.shields.io/badge/PORTFOLIO-00FF99?style=for-the-badge&logo=googlechrome&logoColor=black"/>
+</a>
+
+<br/><br/>
+
+### `ACCESS GRANTED`
+
+**Think Like An Attacker. Defend Like A Professional.**
 
 </div>
+
