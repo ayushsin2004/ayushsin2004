@@ -1,103 +1,139 @@
 
 <div align="center">
 
-# AYUSH SINGH
+<img src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:050505,50:003B32,100:00FF99&text=AYUSH%20SINGH&fontColor=00FF99&fontSize=55&fontAlignY=38&desc=CYBERSECURITY%20%7C%20NETWORK%20SECURITY%20%7C%20PYTHON&descAlignY=58&descSize=15&animation=fadeIn" width="100%"/>
 
-### `Cybersecurity Enthusiast | MCA Student | Security Researcher`
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=19&duration=2500&pause=900&color=00FF99&center=true&vCenter=true&width=650&lines=Initializing+Cybersecurity+Profile...;Exploring+Network+Security;Learning+Ethical+Hacking+%26+VAPT;Analysing+Threats+%7C+Building+Defences;Think+Like+An+Attacker.+Defend+Like+A+Professional." />
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1000&color=00FF99&center=true&vCenter=true&width=600&lines=Exploring+the+World+of+Cybersecurity;Learning+Ethical+Hacking+%26+Network+Security;Building+Security-Focused+Projects;Always+Learning.+Always+Securing." alt="Typing SVG" />
+<br/>
 
-[![GitHub](https://img.shields.io/badge/GitHub-ayushsin2004-181717?style=for-the-badge&logo=github)](https://github.com/ayushsin2004)
-[![Profile Views](https://komarev.com/ghpvc/?username=ayushsin2004&style=for-the-badge&color=00cc88)](https://github.com/ayushsin2004)
-
-</div>
-
----
-
-## `whoami`
-
-I am an MCA student passionate about cybersecurity, network security, and understanding how systems can be protected against evolving threats.
-
-I enjoy exploring security tools, analysing network behaviour, and developing practical projects that strengthen my technical knowledge.
-
-- Focus: Cybersecurity & Network Security
-- Interests: Ethical Hacking, VAPT, Threat Analysis
-- Currently exploring: Security Operations and Incident Response
-- Goal: Build practical skills to solve real-world security challenges.
-
----
-
-## `Technical Arsenal`
-
-**Programming Languages**
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-
-**Cybersecurity & Networking**
-
-![Kali Linux](https://img.shields.io/badge/Kali_Linux-557C94?style=for-the-badge&logo=kalilinux&logoColor=white)
-![Nmap](https://img.shields.io/badge/Nmap-4682B4?style=for-the-badge)
-![Wireshark](https://img.shields.io/badge/Wireshark-1679A7?style=for-the-badge&logo=wireshark&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
-
-**Databases & Tools**
-
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-
----
-
-## `Featured Projects`
-
-### 01. NetSentinel
-Python-based network monitoring project focused on identifying suspicious network traffic.
-
-[![View Repository](https://img.shields.io/badge/View_Project-181717?style=for-the-badge&logo=github)](https://github.com/ayushsin2004/NetSentinel)
-
-### 02. Smart Soil Nutrition Prediction
-AI-based project using image processing and machine learning to estimate soil nutrient parameters and assess soil health.
-
-[![View GitHub](https://img.shields.io/badge/View_GitHub-181717?style=for-the-badge&logo=github)](https://github.com/ayushsin2004)
-
----
-
-## `GitHub Analytics`
-
-<div align="center">
-
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=ayushsin2004&show_icons=true&theme=chartreuse-dark&hide_border=true&rank_icon=github" />
-
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ayushsin2004&layout=compact&theme=chartreuse-dark&hide_border=true" />
-
-<img width="70%" src="https://streak-stats.demolab.com?user=ayushsin2004&theme=chartreuse-dark&hide_border=true" />
+<img src="https://img.shields.io/badge/STATUS-LEARNING%20%26%20BUILDING-00FF99?style=for-the-badge&labelColor=050505"/>
+<img src="https://komarev.com/ghpvc/?username=ayushsin2004&style=for-the-badge&color=00FF99&label=PROFILE+VISITS"/>
 
 </div>
 
 ---
 
-## `Contribution Graph`
+## `01 // WHOAMI`
+
+```bash
+root@ayush:~$ whoami
+```
+
+Cybersecurity enthusiast pursuing an MCA, interested in understanding vulnerabilities, analysing network behaviour, and strengthening digital security.
+
+I enjoy exploring security technologies, solving technical challenges, and building practical projects.
+
+```bash
+root@ayush:~$ cat interests.txt
+
+> Cybersecurity
+> Network Security
+> Ethical Hacking
+> Vulnerability Assessment
+> Threat Detection
+> Security Operations
+```
+
+---
+
+## `02 // TECHNICAL ARSENAL`
 
 <div align="center">
 
+### PROGRAMMING
 
-<img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=ayushsin2004&theme=github-dark&hide_border=true" width="100%" />
+<img src="https://skillicons.dev/icons?i=python,java,cpp,js,html,css,php&theme=dark" />
 
+### SECURITY & OPERATING SYSTEMS
+
+<img src="https://skillicons.dev/icons?i=linux,bash,kali&theme=dark" />
+
+### DATABASES & DEVELOPMENT TOOLS
+
+<img src="https://skillicons.dev/icons?i=mysql,mongodb,firebase,git,github,vscode&theme=dark" />
+
+<br/>
+
+<img src="https://img.shields.io/badge/Nmap-00FF99?style=flat-square&logo=linux&logoColor=black"/>
+<img src="https://img.shields.io/badge/Wireshark-00C8FF?style=flat-square&logo=wireshark&logoColor=black"/>
+<img src="https://img.shields.io/badge/Networking-00FF99?style=flat-square"/>
+<img src="https://img.shields.io/badge/Vulnerability%20Assessment-00C8FF?style=flat-square"/>
 
 </div>
 
 ---
 
-## `Let's Connect`
+## `03 // PROJECTS`
+
+### [01] NetSentinel
+
+**Python-Based Network Monitoring Tool**
+
+A cybersecurity project focused on monitoring network traffic and identifying suspicious activity.
+
+[![Repository](https://img.shields.io/badge/ACCESS%20REPOSITORY-00FF99?style=for-the-badge&logo=github&logoColor=black)](https://github.com/ayushsin2004/NetSentinel)
+
+### [02] Smart Soil Nutrition Prediction
+
+**AI-Based Soil Health Analysis**
+
+Implemented image processing and machine learning models to estimate soil nutrient parameters and assess soil health.
+
+[![GitHub](https://img.shields.io/badge/EXPLORE%20PROJECT-00C8FF?style=for-the-badge&logo=github&logoColor=black)](https://github.com/ayushsin2004)
+
+---
+
+## `04 // GITHUB INTELLIGENCE`
 
 <div align="center">
 
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github)](https://github.com/ayushsin2004)
+<img src="https://github-readme-stats.vercel.app/api?username=ayushsin2004&show_icons=true&hide_border=true&bg_color=050505&title_color=00FF99&icon_color=00C8FF&text_color=FFFFFF&rank_icon=github" width="49%"/>
 
-**"Think like an attacker. Defend like a professional."**
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ayushsin2004&layout=compact&hide_border=true&bg_color=050505&title_color=00FF99&text_color=FFFFFF" width="49%"/>
+
+<br/><br/>
+
+<img src="https://streak-stats.demolab.com?user=ayushsin2004&theme=dark&hide_border=true&background=050505&ring=00FF99&fire=00C8FF&currStreakLabel=00FF99" width="75%"/>
+
+</div>
+
+---
+
+## `05 // ACTIVITY MONITOR`
+
+<div align="center">
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=ayushsin2004&bg_color=050505&color=00FF99&line=00C8FF&point=FFFFFF&area=true&hide_border=true" width="100%"/>
+
+</div>
+
+---
+
+## `06 // CONTRIBUTION SNAKE`
+
+<div align="center">
+
+<img src="https://raw.githubusercontent.com/ayushsin2004/ayushsin2004/output/github-contribution-grid-snake.svg" width="100%"/>
+
+</div>
+
+---
+
+## `07 // CONNECT`
+
+<div align="center">
+
+<a href="https://github.com/ayushsin2004">
+<img src="https://img.shields.io/badge/GITHUB-00FF99?style=for-the-badge&logo=github&logoColor=black"/>
+</a>
+
+<br/><br/>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00FF99,100:050505&height=100&section=footer"/>
+
+### `ACCESS GRANTED`
+
+**Think Like An Attacker. Defend Like A Professional.**
 
 </div>
